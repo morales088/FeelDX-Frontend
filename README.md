@@ -2,7 +2,7 @@
 
 React-based UI for the FeelDX Room Specification Assistant. Allows users to select a room type, pick materials and furniture finishes, view a live specification summary, and generate an AI-powered design analysis.
 
-> **Note:** The frontend fetches all room and material data from the backend API. Make sure the backend is running before starting the frontend. See the [backend README](../backend/README.md) for setup instructions.
+> **Note:** The frontend fetches all room and material data from the backend API. Make sure the backend is running before starting the frontend. See the [FeelDX Backend](https://github.com/morales088/FeelDX-Backend) for setup instructions.
 
 ---
 
@@ -48,8 +48,11 @@ src/
 
 ### Setting up the backend first
 
+Clone and run the backend from [FeelDX-Backend](https://github.com/morales088/FeelDX-Backend):
+
 ```bash
-cd ../backend
+git clone https://github.com/morales088/FeelDX-Backend.git
+cd FeelDX-Backend
 npm install
 npm run start:dev
 ```
